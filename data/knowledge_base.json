@@ -1,0 +1,86 @@
+[
+  {
+    "id": "KB001",
+    "title": "Phishing",
+    "description": "Phishing is a technique used by attackers to obtain sensitive information by masquerading as a trustworthy entity in an email or other communication channel. It is often the first step in credential theft and is mapped to MITRE ATT&CK technique T1566. Detecting suspicious sender domains, unexpected attachments and urgent language can help identify phishing attempts.",
+    "attack_id": "T1566",
+    "recommendations": [
+      "Train staff to recognise phishing indicators",
+      "Implement email filtering and anti‑spoofing technologies",
+      "Deploy multi‑factor authentication to reduce credential abuse"
+    ],
+    "category": "phishing"
+  },
+  {
+    "id": "KB002",
+    "title": "Ransomware",
+    "description": "Ransomware is malicious software that encrypts a victim’s data and demands payment for the decryption key. This attack corresponds to MITRE ATT&CK technique T1486. Recent campaigns have targeted healthcare and municipal services, causing significant operational disruptions. Monitoring suspicious process execution and file modifications can aid early detection.",
+    "attack_id": "T1486",
+    "recommendations": [
+      "Maintain regular, offline backups and test recovery procedures",
+      "Patch operating systems and software promptly",
+      "Segment networks to limit lateral movement"
+    ],
+    "category": "ransomware"
+  },
+  {
+    "id": "KB003",
+    "title": "Command and Control",
+    "description": "Command and Control (C2) channels allow attackers to remotely control compromised systems. Techniques include leveraging web traffic (T1071) or custom protocols. Attackers may use domain fronting and encrypted channels to evade detection. Detecting unusual outbound connections and beaconing patterns can reveal C2 activity.",
+    "attack_id": "T1071",
+    "recommendations": [
+      "Monitor DNS and HTTP/S traffic for abnormal patterns",
+      "Implement egress filtering and block known malicious domains",
+      "Deploy behavioural analytics to detect beaconing"
+    ],
+    "category": "c2"
+  },
+  {
+    "id": "KB004",
+    "title": "Data Exfiltration",
+    "description": "Data exfiltration involves unauthorised transfer of sensitive data from an organisation to an external destination. Attackers may compress and encrypt data before exfiltration and use covert channels such as DNS tunnelling. MITRE ATT&CK techniques T1041 and T1020 describe exfiltration via command and control channels and automated mechanisms.",
+    "attack_id": "T1041,T1020",
+    "recommendations": [
+      "Implement data loss prevention (DLP) tools",
+      "Monitor outbound traffic for unusual volumes or destinations",
+      "Encrypt sensitive data at rest and in transit"
+    ],
+    "category": "data_exfiltration"
+  },
+  {
+    "id": "KB005",
+    "title": "Credential Dumping",
+    "description": "Credential dumping refers to the extraction of account credentials from operating systems and software. Attackers target LSASS memory or the SAM database and can then reuse credentials for lateral movement. This technique is mapped to MITRE ATT&CK T1003 and its sub‑techniques.",
+    "attack_id": "T1003",
+    "recommendations": [
+      "Restrict access to secrets and disable unnecessary services",
+      "Monitor systems for suspicious access to LSASS or registry hives",
+      "Implement endpoint protection and memory scanning"
+    ],
+    "category": "credential_dumping"
+  },
+  {
+    "id": "KB006",
+    "title": "SQL Injection",
+    "description": "SQL injection is a web application vulnerability that allows attackers to manipulate database queries by injecting malicious SQL code. It can lead to data disclosure, modification or destruction. OWASP lists SQL injection as a top security risk and provides remediation guidelines.",
+    "attack_id": "T1505",
+    "recommendations": [
+      "Use parameterised queries or prepared statements",
+      "Validate and sanitise all user inputs",
+      "Employ web application firewalls to block malicious queries"
+    ],
+    "category": "sql_injection"
+  },
+  {
+    "id": "KB007",
+    "title": "DDoS Attack",
+    "description": "A Distributed Denial‑of‑Service (DDoS) attack floods a target with traffic to exhaust resources and render services unavailable. Attackers leverage botnets or amplification techniques (e.g., via misconfigured DNS servers) to maximise impact. DDoS is not mapped to a single MITRE technique but is a common tactic used by cybercriminals and hacktivist groups.",
+    "attack_id": "",
+    "recommendations": [
+      "Engage with a DDoS mitigation service",
+      "Implement rate limiting and traffic filtering",
+      "Maintain redundant infrastructure and failover plans"
+    ],
+    "category": "ddos"
+  }
+]
